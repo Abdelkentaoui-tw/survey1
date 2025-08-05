@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<html>
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple web page example">
+    <title>My Web Page</title>
+</head>
+<body>
+    <h1>Questionnaire de satisfaction</h1>
+    <p>merci de prendre de votre temps pour répondre à nos questions!</p>
+    <form>
+        <div>
+        <label for="nom-label" name="nom">votre nom:</label>
+        <input type="text" id="nom-label" name="nom" placeholder="votre nom" required>
+        </div>
+        <div>
+        <label for="prenom-label" name="prenom">votre prénom:</label>
+        <input type="text" id="prenom-label" name="prenom" placeholder="votre prénom" required>
+        </div>
+        <div>
+        <label for="métier-label" name="métier">métier:</label>
+        <input type="text" id="métier-label" name="métier" placeholder="votre activité professionnelle" required>
+        </div>
+        <div>
+        <label for="age-label" name="age"> votre age:</label>
+        <input type="text" id="age-label" name="age" min="18" max="120" placeholder="votre age" required>
+        </div>
+        <div>
+        <label for="mot-de-passe-label" name="mot-de-passe">insérer un mot de passe:</label>
+        <input type="text" id="mot-de-passe-label" name="mot-de-passe" placeholder="votre mot de passe" required>
+        </div>
+        <div>
+        <legend>être vous actuellement en recherche d'emploi?</legend>
+        <label for="avec"> <input id="avec" type="radio" name="situation" class="inline" required checked> en recherche d'emploi </label>
+        <label for="sans"> <input id="sans" type="radio" name="situation" class="inline"  required> en reconversion </label> 
+        </div>  
+        <div>
+        <legend>être vous actuellement en recherche d'emploi?</legend>
+        <label for=""> <input id="" type="checkbox" name="" class="info" required> en recherche d'emploi </label>
+        <label for=""> <input id="s"ype="checkbox" name="" class="info"  required>  </label> 
+        </div>  
+
+
+
+
+
+
+
+
+        </form>
+</body>
+</html>
